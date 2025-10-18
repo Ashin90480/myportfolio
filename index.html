@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashin JS - Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Montserrat:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #111;
+      font-family: 'Montserrat', sans-serif;
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* HEADER SECTION */
+    .header-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url('header-background.jpg') no-repeat center center/cover;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .header-content {
+      max-width: 1000px;
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .header-content img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      border: 5px solid #ff4d4d;
+      box-shadow: 0 15px 40px rgba(255,77,77,0.5);
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .header-content img:hover {
+      transform: scale(1.08) rotate(2deg);
+    }
+
+    .header-text h1 {
+      font-family: 'Merriweather', serif;
+      font-size: 52px;
+      color: #fff;
+      text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+    }
+
+    .header-text h2 {
+      font-size: 22px;
+      font-weight: 500;
+      color: #ffcc00;
+      margin-top: 10px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      max-width: 850px;
+      margin: 60px auto;
+      color: #ddd;
+      text-align: justify;
+      font-size: 18px;
+      padding: 0 20px;
+    }
+
+    .about h3 {
+      color: #ff4d4d;
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    .about h3::after {
+      content: '';
+      width: 60px;
+      height: 3px;
+      background: #ff4d4d;
+      display: block;
+      margin: 10px auto 0 auto;
+      border-radius: 2px;
+    }
+
+    /* NAVIGATION BUTTONS */
+    .nav {
+      margin: 50px auto 80px auto;
+      text-align: center;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      padding: 0 15px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(135deg, #ff4d4d, #ff944d);
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 20px rgba(255,77,77,0.4);
+    }
+
+    .nav a:hover {
+      background: linear-gradient(135deg, #ff944d, #ffcc00);
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 12px 25px rgba(255,148,77,0.6);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #aaa;
+      font-size: 14px;
+      border-top: 1px solid #333;
+    }
+
+    footer a {
+      color: #ff4d4d;
+      text-decoration: none;
+      margin: 0 8px;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffcc00;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+      }
+
+      .header-content img {
+        width: 170px;
+        height: 170px;
+      }
+
+      .header-text h1 {
+        font-size: 38px;
+      }
+
+      .header-text h2 {
+        font-size: 20px;
+      }
+
+      .about h3 {
+        font-size: 26px;
+      }
+
+      .about {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .header-section {
+        padding: 70px 15px;
+      }
+
+      .header-content img {
+        width: 140px;
+        height: 140px;
+      }
+
+      .header-text h1 {
+        font-size: 30px;
+      }
+
+      .header-text h2 {
+        font-size: 18px;
+      }
+
+      .nav a {
+        width: 90%;
+        display: block;
+        margin: 8px auto;
+      }
+
+      /* Fix About text spacing on small screens */
+      .about {
+        text-align: left;      /* left-align text instead of justify */
+        line-height: 1.5;      /* better readability */
+        font-size: 15px;       /* slightly smaller font for mobile */
+        padding: 0 15px;       /* reduce side padding */
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER SECTION -->
+  <section class="header-section">
+    <div class="header-content">
+      <img src="myimageblue.jpg" alt="Ashin JS">
+      <div class="header-text">
+        <h1>ASHIN JS</h1>
+        <h2>Computer Science & Engineering Student</h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <div class="about">
+    <h3>About Me</h3>
+    <p>
+      I am Ashin JS, a passionate Computer Science Engineering student at John Cox Engineering College, Thiruvananthapuram. 
+      I explore technologies that solve real-world problems, focusing on software development, AI, and innovative solutions.
+      <br><br>
+      I am building strong technical skills through academic projects, internships, and active participation in IEEE events 
+      to stay updated with emerging trends. I welcome collaborations, continuous learning, and opportunities that challenge me 
+      to grow as a future engineer.
+    </p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <div class="nav">
+      <a href="experience.html"><i class="fas fa-briefcase"></i> Experience</a>
+      <a href="skills.html"><i class="fas fa-cogs"></i> Skills</a>
+      <a href="project.html"><i class="fas fa-project-diagram"></i> Projects</a>
+      <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Ashin JS | Designed & Developed by Me | 
+  </footer>
+
+</body>
+</html>

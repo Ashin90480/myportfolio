@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experience - Ashin JS</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      padding: 50px 20px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff4d4d;
+      font-family: 'Merriweather', serif;
+      font-size: 42px;
+      margin-bottom: 45px;
+      text-shadow: 0 3px 10px rgba(255, 77, 77, 0.3);
+    }
+
+    /* EXPERIENCE BOX */
+    .exp-box {
+      max-width: 850px;
+      margin: 25px auto;
+      background: #1c1c1c;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(255, 77, 77, 0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .exp-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(255, 77, 77, 0.4);
+    }
+
+    .exp-box h2,
+    .exp-box h3,
+    .exp-box h4 {
+      color: #ffcc00;
+      font-family: 'Merriweather', serif;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .exp-box p {
+      font-size: 17px;
+      color: #ddd;
+      margin-top: 6px;
+      text-align: justify; /* keep justify on desktop */
+    }
+
+    /* BACK BUTTON */
+    .back-btn {
+      display: inline-block;
+      margin: 50px auto 0 auto;
+      background: linear-gradient(135deg, #ff4d4d, #ff944d);
+      color: white;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+      font-size: 16px;
+      box-shadow: 0 6px 20px rgba(255, 77, 77, 0.3);
+    }
+
+    .back-btn:hover {
+      background: linear-gradient(135deg, #ff944d, #ffcc00);
+      transform: translateY(-4px);
+    }
+
+    /* SPACING BETWEEN BOXES */
+    .exp-box + .exp-box {
+      border-top: 1px solid #333;
+      padding-top: 25px;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 900px) {
+      h1 {
+        font-size: 34px;
+      }
+
+      .exp-box {
+        padding: 25px;
+      }
+
+      .exp-box h2,
+      .exp-box h3,
+      .exp-box h4 {
+        font-size: 20px;
+      }
+
+      .exp-box p {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 40px 15px;
+      }
+
+      h1 {
+        font-size: 30px;
+        margin-bottom: 35px;
+      }
+
+      .exp-box {
+        padding: 20px;
+      }
+
+      .exp-box h2,
+      .exp-box h3,
+      .exp-box h4 {
+        font-size: 18px;
+      }
+
+      /* FIX TEXT SPACING ON MOBILE */
+      .exp-box p {
+        font-size: 15px;
+        text-align: left; /* left-align text on mobile */
+        line-height: 1.5; /* improve readability */
+      }
+
+      .back-btn {
+        display: block;
+        width: 90%;
+        text-align: center;
+        font-size: 15px;
+        padding: 10px 18px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      h1 {
+        font-size: 26px;
+      }
+
+      .exp-box {
+        padding: 18px;
+      }
+
+      .exp-box p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>My Experience</h1>
+
+  <div class="exp-box">
+    <h2>IEEE Chairperson</h2>
+    <p>Serving as the Chairperson of IEEE SB at John Cox Engineering College, leading technical workshops and student development programs.</p>
+  </div>
+
+  <div class="exp-box">
+    <h2>Internship at Keltron Knowledge Center</h2>
+    <p>Worked as a web development intern, gaining hands-on experience with HTML, CSS, JavaScript, and backend technologies.</p>
+  </div>
+
+  <div class="exp-box">
+    <h2>Second Prize in IDEA Presentation Competition</h2>
+    <p>Received second prize in the idea presentation competition in our college.</p>
+  </div>
+
+  <div class="exp-box">
+    <h3>Participated in YUKTHI '25</h3>
+    <p>Participated in a Robotics workshop focused on Arduino, IR sensors, and motor drivers to build a line-following robot.</p>
+  </div>
+
+  <div class="exp-box">
+    <h4>Participated in Cybersecurity Workshop</h4>
+    <p>Attended Kerala's largest cybersecurity workshop at Mohandas Engineering College, specializing in phishing, one of the most prevalent cybersecurity threats.</p>
+  </div>
+
+  <div class="exp-box">
+    <h4>Kerala Innovation Festival</h4>
+    <p>Participated at Kochi, interacting with startup founders, industry experts, and student innovators.</p>
+  </div>
+
+  <div class="exp-box">
+    <h4>IEEE YES'S '25</h4>
+    <p>Participated in IEEE YES'S 25 at NIT Calicut, interacting with engineering students across Kerala.</p>
+  </div>
+
+  <a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+</body>
+</html>

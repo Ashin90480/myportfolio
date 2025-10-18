@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills - Ashin JS</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: black;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #ff4d4d;
+    }
+
+    /* Container for skills */
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto 50px auto;
+    }
+
+    /* Individual skill box */
+    .skill-box {
+      background: white;
+      color: black;
+      padding: 20px 30px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 15px rgba(255,255,255,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+      flex: 1 1 200px; /* makes it responsive */
+      max-width: 250px;
+      cursor: default;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(255,255,255,0.4);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: white;
+      background: darkred;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background: crimson;
+    }
+
+    /* Responsive text sizes */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 30px;
+      }
+
+      .skill-box {
+        font-size: 16px;
+        padding: 15px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 26px;
+      }
+
+      .skill-box {
+        font-size: 14px;
+        padding: 12px 15px;
+        max-width: 100%;
+      }
+
+      .skills-container {
+        gap: 15px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <h1>Skills</h1>
+
+  <div class="skills-container">
+    <div class="skill-box">Java</div>
+    <div class="skill-box">Python</div>
+    <div class="skill-box">Web Development (HTML, CSS, JS)</div>
+    <div class="skill-box">Program development</div>
+    <div class="skill-box">Leadership</div>
+    <div class="skill-box">Problem solving</div>
+    <div class="skill-box">Interest in hardware</div>
+    <div class="skill-box">Web designing</div>
+    <div class="skill-box">Idea Incubation</div>
+    <div class="skill-box">Presentation</div>
+  </div>
+
+  <a href="index.html" class="back-btn">⬅ Back to Home</a>
+
+</body>
+</html>
